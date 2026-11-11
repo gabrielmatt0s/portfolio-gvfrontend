@@ -79,7 +79,7 @@
 
   /* project cards: big image half the card, text beside it */
   .window-stack{border-top:1px solid var(--line);padding:48px 0 140px;display:flex;flex-direction:column;}
-  .window-card{display:flex;background:var(--panel);border:1px solid var(--line);box-shadow:0 26px 52px rgba(0,0,0,.5);overflow:hidden;transition:transform .25s,box-shadow .25s;}
+  .window-card{display:flex;background:var(--panel);border:1px solid var(--line);box-shadow:0 26px 52px rgba(0,0,0,.5);overflow:hidden;transition:transform .25s,box-shadow .25s;perspective:800px;}
   .window-card:hover{transform:translateY(-6px);box-shadow:0 34px 64px rgba(0,0,0,.6);}
   .window-card:nth-child(even){flex-direction:row-reverse;}
   .window-card:nth-child(1){margin-bottom:56px;}
@@ -90,7 +90,7 @@
   .window-card:nth-child(6){margin-bottom:40px;}
   .window-card:nth-child(7){margin-bottom:0;}
 
-  .window-media{flex:0 0 50%;max-width:50%;display:flex;flex-direction:column;}
+  .window-media{flex:0 0 50%;max-width:50%;display:flex;flex-direction:column;transform-style:preserve-3d;will-change:transform;}
   .window-chrome{height:40px;background:var(--bg-alt);border-bottom:1px solid var(--line);display:flex;align-items:center;gap:7px;padding:0 15px;flex:0 0 auto;}
   .window-chrome i{width:8px;height:8px;border-radius:50%;background:var(--fg-faint);display:inline-block;}
   .window-chrome b{font-family:var(--mono);font-weight:400;font-size:11px;color:var(--fg-faint);margin-left:10px;}
