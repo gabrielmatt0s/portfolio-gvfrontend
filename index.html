@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GV Front End | Site, Google, IA no WhatsApp e motion</title>
+<meta name="description" content="Site, Google, IA no WhatsApp, redes sociais e vídeo em motion pra empresa que quer ser encontrada e responder rápido. Veja os trabalhos e peça orçamento.">
+<meta name="theme-color" content="#0A0A0A">
+<meta property="og:type" content="website">
+<meta property="og:title" content="GV Front End | Site, Google e IA no WhatsApp">
+<meta property="og:description" content="Veja trabalhos de clientes reais e peça orçamento pelo WhatsApp.">
+<meta property="og:image" content="https://gvfrontend.vercel.app/m/og.jpg">
+<meta property="og:url" content="https://gvfrontend.vercel.app/">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://gvfrontend.vercel.app/">
+<link rel="icon" href="m/gv-mono.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="preload" as="script" href="m/cena.js?v=5f2917aa"><link rel="preload" as="image" href="m/bella.webp">
+<style>
+:root{color-scheme:dark;--bg:#0A0A0A;--line:#2A2A2A;--ink:#F3F2EE;--dim:#B4B4AD;--gold:#C6A15C;--paper:#F3F2EE;--fd:"Space Grotesk",system-ui,sans-serif;--hd:57px}
+*{box-sizing:border-box;min-width:0}html{scroll-behavior:smooth;scroll-padding-top:var(--hd)}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+img,video{max-width:100%;display:block}a{color:inherit}button{font:inherit;color:inherit;cursor:pointer}
+.band{padding:clamp(64px,8vw,120px) max(5vw,18px)}.in{max-width:1240px;margin:auto}
+h1,h2,h3{font-family:var(--fd);letter-spacing:-.025em;margin:0;text-wrap:balance}
+h1{font-size:clamp(36px,4.7vw,78px);line-height:.98;text-transform:uppercase}
+h2{font-size:clamp(34px,4.8vw,66px);line-height:1.02}h3{font-size:clamp(23px,2.4vw,30px);line-height:1.15}p{margin:0;max-width:60ch}
+header{position:sticky;top:0;z-index:9;background:#0A0A0A;border-bottom:1px solid var(--line);height:var(--hd)}
+header .in{display:flex;align-items:center;gap:24px;height:100%;padding:0 max(5vw,18px);max-width:none}
+header img{height:34px}nav{display:flex;gap:22px;margin-left:auto;font-size:15px}nav a{text-decoration:none;color:var(--dim);padding:10px 0}nav a:hover{color:var(--ink)}
+.bt{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 24px;background:var(--gold);color:#0A0A0A;font-weight:600;text-decoration:none;border:0;border-radius:4px;transition:background .2s}
+.bt:hover{background:#DBC27E}.bt.s{min-height:44px;padding:0 16px;font-size:15px}
+.bt.o{background:none;color:inherit;border:1px solid currentColor}.bt.o:hover{background:#8883}
+a:focus-visible,summary:focus-visible,button:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+/* palco */
+.palco{position:relative;height:620vh;--a:#0E3A63;--b:#061627;--i:#F6F5F1;--d:#C6D0DA;color:var(--i)}
+.palco[data-c=mariana]{--a:#F4EFE8;--b:#D3C6B8;--i:#2A2524;--d:#4F4643}
+.palco[data-c=conceito]{--a:#0C4A57;--b:#021A24;--i:#F2F6F6;--d:#BFD0D3}
+.tela0{position:sticky;top:var(--hd);height:calc(100vh - var(--hd));height:calc(100svh - var(--hd));overflow:clip;background:var(--b);transition:background .7s}
+.luzes{position:absolute;left:-40%;top:-40%;width:180%;height:180%;will-change:transform;pointer-events:none}
+.luz{position:absolute;inset:0;background:radial-gradient(circle farthest-side at 50% 50%,var(--a),transparent 62%);transition:opacity .7s;opacity:0}
+.palco[data-c=bella] .luz:nth-of-type(1),.palco[data-c=mariana] .luz:nth-of-type(2),.palco[data-c=conceito] .luz:nth-of-type(3){opacity:1}
+.luz:nth-of-type(1){--a:#12497C}.luz:nth-of-type(2){--a:#FBF8F3}.luz:nth-of-type(3){--a:#0F5F6E}
+#gl{opacity:0;transition:opacity .5s;position:absolute;inset:0;width:100%;height:100%;touch-action:pan-y;user-select:none;-webkit-user-select:none}
+.abre,.passo{position:absolute;left:max(5vw,18px);width:min(43vw,740px);pointer-events:none}.abre>*{transition:color .5s}
+.abre{top:0;bottom:104px;display:flex;flex-direction:column;justify-content:center}.abre p{color:var(--d);font-size:clamp(17px,1.4vw,20px);margin:20px 0 26px;max-width:42ch}.abre .bt{align-self:flex-start;pointer-events:auto}
+.passo{top:0;bottom:0;display:flex;flex-direction:column;justify-content:center;visibility:hidden;opacity:0}.passo p{color:var(--d);font-size:clamp(18px,1.5vw,21px);margin-top:18px;max-width:36ch}
+.passo.dir{left:auto;right:max(5vw,18px);width:min(38vw,540px)}
+.esc{position:absolute;left:max(5vw,18px);right:max(5vw,18px);bottom:22px;display:flex;align-items:flex-end;gap:14px}
+.esc>div{display:flex;gap:4px;flex:1;max-width:660px}
+.esc div button{flex:1;text-align:left;background:none;border:0;border-top:3px solid color-mix(in srgb,var(--i) 32%,transparent);padding:11px 8px 8px 0;min-height:60px;position:relative;line-height:1.25;font-size:15px;color:var(--d)}
+.esc div button::before{content:"";position:absolute;left:0;right:0;top:-3px;height:3px;background:var(--i);transform-origin:0 0;transform:scaleX(0)}
+.esc button b{display:block;font:700 18px/1.2 var(--fd)}.esc button[aria-pressed=true]{color:var(--i)}.esc button[aria-pressed=true]::before{transform:scaleX(max(.04,var(--t,0)))}.esc div button:hover{color:var(--i)}
+#som{margin-left:auto;color:var(--i);white-space:nowrap;border-radius:4px;background:none;border:1px solid currentColor;min-height:48px;padding:0 18px;font-weight:600}#som:hover{background:#8883}
+#fila{position:absolute;width:2px;height:2px;overflow:hidden;opacity:.01;pointer-events:none;bottom:0;left:0}#fila video{width:2px;height:2px}
+#plano{display:none}
+.plano{height:auto}.plano .esc{flex-wrap:wrap}.plano .tela0{position:relative;top:0;height:auto;display:grid;padding:32px max(5vw,18px)}.plano #gl{display:none}.plano .abre,.plano .passo,.plano .esc{position:relative;inset:auto;width:auto;visibility:visible;opacity:1;padding:14px 0}.plano .passo.dir,.plano .abre,.plano .passo,.plano .esc{inset:auto!important}.plano #plano{display:block;width:min(320px,100%);aspect-ratio:9/16;border-radius:20px;margin:16px auto;position:relative}
+#gl.ok{opacity:1}.jan,.cel{will-change:transform}
+/* palco empilhado: janela quadrada ou em pé */
+.pilha .abre,.pilha .passo,.pilha .passo.dir{left:18px;right:18px;width:auto;justify-content:flex-start;bottom:auto}
+.pilha .abre{top:22px}.pilha .abre h1{font-size:clamp(30px,8.9vw,60px)}.pilha .abre p{font-size:16px;margin:12px 0 14px;line-height:1.4}.pilha .abre .bt{min-height:46px}
+.pilha .passo{top:24px}.pilha .passo h2{font-size:clamp(30px,8.4vw,58px)}.pilha .passo p{margin-top:10px;font-size:17px;line-height:1.4}
+@media(max-width:599px){.pilha .esc{bottom:10px;left:14px;right:14px;flex-direction:column;align-items:stretch;gap:4px}.pilha .esc>div{order:2}.pilha .esc div button{min-height:54px;font-size:13px;padding-right:4px}.pilha .esc button b{font-size:15.5px}.pilha #som{align-self:center;margin:0 0 6px;min-height:44px;background:var(--i);color:var(--b);border:0;font-size:15px}}
+@media(min-width:600px){.pilha .abre,.pilha .passo,.pilha .passo.dir{align-items:center;text-align:center;top:34px}.pilha .abre .bt{align-self:center}.pilha .abre p,.pilha .passo p{font-size:19px;max-width:46ch}}
+@media(max-height:560px) and (min-aspect-ratio:12/10){.abre{bottom:74px}.abre h1{font-size:clamp(24px,3.7vw,44px)}.abre p{font-size:15px;margin:10px 0 12px}.abre .bt{min-height:44px}.esc{bottom:8px}.esc div button{min-height:48px;padding-top:6px;font-size:13px}.passo h2{font-size:clamp(26px,4.4vw,44px)}.passo p{font-size:16px;margin-top:10px}}
+@media(max-width:599px) and (max-height:700px){.pilha .abre p{display:none}.pilha .abre .bt{margin-top:12px}}
+/* trabalhos */
+.topo{display:grid;gap:16px;margin-bottom:clamp(28px,4vw,48px)}.topo p{color:var(--dim)}
+.caso{--k:.5;--e:1;position:sticky;top:var(--hd);min-height:calc(100vh - var(--hd));background:var(--b);color:var(--i);display:grid;align-items:center;padding:44px max(5vw,18px);overflow:clip;border-radius:28px 28px 0 0;box-shadow:0 -20px 50px #0006}
+.caso .in{width:100%;display:grid;grid-template-columns:minmax(0,.72fr) minmax(0,1.28fr);gap:clamp(28px,5vw,80px);align-items:center}
+.caso h3{font-size:clamp(34px,4vw,58px);line-height:1}.caso .tipo{color:var(--d);margin-bottom:12px}.caso p.t{color:var(--d);margin-top:18px;font-size:18px}
+.caso ul{margin:22px 0 28px;padding:0;list-style:none}.caso li{padding:10px 0;border-top:1px solid color-mix(in srgb,var(--i) 24%,transparent)}
+.cena{position:relative;padding:0 0 7% 0;perspective:1600px}
+.jan{border-radius:12px;overflow:hidden;box-shadow:0 40px 80px #0007;transform:translateY(calc((.5 - var(--k))*60px)) rotateY(calc((1 - var(--e))*-26deg)) rotateX(calc((1 - var(--e))*14deg)) scale(calc(.86 + var(--e)*.14));transform-origin:60% 60%;background:#e9e9e7;width:92%}
+.jan::before{content:"";display:block;height:26px;background:radial-gradient(circle at 16px 13px,#b9b9b4 4.5px,transparent 5px),radial-gradient(circle at 32px 13px,#b9b9b4 4.5px,transparent 5px),radial-gradient(circle at 48px 13px,#b9b9b4 4.5px,transparent 5px)}
+.jan img{width:100%;height:auto}
+.cel{position:absolute;right:0;bottom:0;width:26%;padding:0;border:6px solid #0b0b0c;background:#0b0b0c;border-radius:24px;overflow:hidden;box-shadow:0 30px 60px #0009;transform:translateY(calc((.5 - var(--k))*-190px + (1 - var(--e))*160px)) rotate(calc((1 - var(--e))*10deg))}
+.cel video{width:100%;aspect-ratio:9/16;object-fit:cover;border-radius:17px}.cel span{position:absolute;left:8px;right:8px;bottom:8px;background:#0A0A0Aee;color:#fff;border-radius:12px;font-size:13px;font-weight:600;padding:8px 4px;line-height:1.2}
+.c1{--b:#07263F;--i:#F6F5F1;--d:#C6D0DA}.c2{--b:#E9E3DB;--i:#2A2524;--d:#544B47}.c3{--b:#022B37;--i:#F2F6F6;--d:#BFD0D3}.c4{--b:#1B1713;--i:#F3EDE2;--d:#C9BFB0}
+.c4 .cena{padding-bottom:0!important}
+/* serviços */
+.claro{background:var(--paper);color:#0A0A0A;position:relative;z-index:2}.claro .topo p{color:#46463f}
+.duo{--al:min(calc(100vh - var(--hd) - 56px),740px);display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(32px,6vw,96px)}
+.vis{container-type:size;position:sticky;top:calc(var(--hd) + (100vh - var(--hd) - var(--al))/2);height:var(--al);border-radius:28px;display:grid;place-items:center;background:#D8CCBF;transition:background .6s;overflow:hidden;perspective:1400px}
+.vis[data-s="1"]{background:#0F4270}.vis[data-s="2"]{background:#3A2418}.vis[data-s="3"]{background:#C8B4A2}.vis[data-s="4"]{background:#0C4F5C}
+.tel{position:relative;height:min(88cqh,calc(76cqw*16/9));aspect-ratio:9/16;border-radius:34px;overflow:hidden;background:#0b0b0c;box-shadow:0 0 0 8px #0b0b0c,0 0 0 9.5px #3a3a3c,0 40px 70px #0008;transform:rotateY(-9deg) rotateX(2deg);transition:transform .8s cubic-bezier(.2,.8,.2,1);will-change:transform}
+.vis[data-s="1"] .tel,.vis[data-s="3"] .tel{transform:rotateY(9deg) rotateX(2deg)}
+.tel>*{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity .4s}.tel>.on{opacity:1}
+.rola img{width:100%;height:auto}.roda .rola.on img{animation:desce 16s ease-in-out infinite alternate}@keyframes desce{0%,8%{transform:none}92%,100%{transform:translateY(-72.6%)}}
+.lista{padding-block:calc((var(--al) - 46vh)/2)}
+.sv{display:grid;gap:10px;align-content:center;min-height:46vh;padding:26px 0;border-top:1px solid #cfcdc4;text-decoration:none;color:#5c5c55;transition:color .35s}
+.sv h3{font-size:clamp(30px,4vw,56px);line-height:1}.sv.on{color:#0A0A0A}.sv p{font-size:19px}.sv span{justify-self:start;font-weight:600;border-bottom:2px solid #9A7530;padding-bottom:3px;margin-top:8px}.sv img{display:none}
+.pas{--k:1;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));margin:0;padding:0;list-style:none;position:relative;border-top:3px solid var(--line)}
+.pas::before{content:"";position:absolute;left:0;right:0;top:-3px;height:3px;background:var(--gold);transform-origin:0 0;transform:scaleX(var(--k))}
+.pas li{padding:24px 24px 8px 0}.pas p{color:var(--dim);margin-top:10px;font-size:16px}
+details{border-top:1px solid var(--line)}details:last-of-type{border-bottom:1px solid var(--line)}
+summary{cursor:pointer;padding:20px 40px 20px 0;font:500 19px/1.3 var(--fd);list-style:none;position:relative}summary::-webkit-details-marker{display:none}
+summary::after{content:"+";position:absolute;right:6px;top:14px;font-size:28px;color:var(--gold)}details[open] summary::after{content:"\2212"}details p{color:var(--dim);padding-bottom:22px}
+.faq{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:40px}
+.fim{text-align:center;position:relative;overflow:clip;border-top:1px solid var(--line)}.fim p{margin:18px auto 28px;color:var(--dim)}.fim .g{position:absolute;inset:0;margin:auto;width:min(720px,110vw);opacity:.05;pointer-events:none}.fim .in{position:relative}
+footer{border-top:1px solid var(--line);padding:26px max(5vw,18px) 96px;color:var(--dim);font-size:15px;display:flex;flex-wrap:wrap;gap:12px 28px}footer a{padding:6px 0}footer span{margin-right:auto}
+#ver{border:0;padding:0;background:none;max-width:none;max-height:none;margin:auto;height:min(94svh,960px);aspect-ratio:9/16;overflow:visible}#ver::backdrop{background:#000d}#ver video{height:100%;width:100%;border-radius:18px;background:#111}
+.fecha{position:absolute;top:10px;right:10px;min-width:44px;min-height:44px;border-radius:22px;border:0;background:#000b;color:#fff;padding:0 16px;font-weight:600}
+.fixo{display:none}
+@media(max-width:860px){nav{display:none}header .bt{margin-left:auto}
+.caso{position:relative;top:0;min-height:0;padding:44px 18px 56px;margin-top:-28px}.caso .in,.duo,.faq{grid-template-columns:minmax(0,1fr)}.cena{order:-1;padding-bottom:34%}.jan{width:100%}.cel{width:42%;border-width:5px;border-radius:20px;right:4%}.cel video{border-radius:14px}
+.vis{display:none}.lista{padding:0}.sv{grid-template-columns:minmax(0,1fr) 92px;min-height:0;color:#0A0A0A;column-gap:18px;align-items:center}.sv>div{display:grid;gap:8px}.sv p{font-size:16px}.sv h3{font-size:27px}.sv img{display:block;width:92px;height:163px;object-fit:cover;object-position:50% 0;border-radius:10px}
+.pas{grid-template-columns:minmax(0,1fr);border-top:0;border-left:3px solid var(--line)}.pas::before{right:auto;top:0;bottom:0;left:-3px;width:3px;height:auto;transform:scaleY(var(--k))}.pas li{padding:14px 0 14px 20px}.pas p{margin-top:4px}
+.fixo{display:flex;position:fixed;left:14px;right:14px;bottom:14px;z-index:8;box-shadow:0 10px 30px #000c;opacity:0;pointer-events:none;transition:opacity .25s}.fixo.on{opacity:1;pointer-events:auto}}
+@media(min-width:861px){.sv>div{display:grid;gap:10px}}
+@media(max-width:420px){header img{height:28px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important;animation:none!important}}
+</style>
+</head>
+<body>
+<header><div class="in"><a href="#topo" aria-label="GV Front End, início"><img src="m/gv-logo.svg" alt="GV Front End" height="34"></a>
+<nav aria-label="Seções"><a href="#trabalhos">Trabalhos</a><a href="#servicos">Serviços</a><a href="#como">Como funciona</a><a href="#duvidas">Dúvidas</a></nav>
+<a class="bt s" data-z="Oi, Gabriel! Vi o site da GV e quero um orçamento.">Pedir orçamento</a></div></header>
+<main id="topo">
+<section class="palco" id="palco" data-c="bella" data-t="claro"><div class="tela0">
+<div class="luzes"><div class="luz"></div><div class="luz"></div><div class="luz"></div></div>
+<canvas id="gl" role="img" aria-label="Três celulares em 3D com os vídeos da Bella, da Dra. Mariana e da Conceito"></canvas>
+<div class="abre"><h1>Teu cliente procura, te acha e é respondido</h1><p>Site, Google, IA no WhatsApp, redes sociais e vídeo em motion, tudo feito pela mesma pessoa.</p><a class="bt" data-z="Oi, Gabriel! Vi o site da GV e quero um orçamento.">Pedir orçamento no WhatsApp</a></div>
+<video id="plano" playsinline></video>
+<div class="esc"><div role="group" aria-label="Escolhe o vídeo"><button aria-pressed="true"><b>Bella</b>Padaria</button><button aria-pressed="false"><b>Dra. Mariana</b>Dermatologista</button><button aria-pressed="false"><b>Conceito</b>Stands pra feiras</button></div><button id="som">Assistir com som</button></div>
+<div class="passo"><h2>Ele procura por perto</h2><p>Perfil no Google e busca trabalhados pra tua empresa ser a que aparece.</p></div>
+<div class="passo dir"><h2>Abre o teu site</h2><p>Carrega rápido no celular, mostra o que tu vende e deixa o contato a um toque.</p></div>
+<div class="passo"><h2>É respondido na hora</h2><p>O atendente de IA tira as dúvidas a qualquer hora e a tua equipe fecha.</p></div>
+<div class="passo dir"><h2>E te vê de novo no feed</h2><p>Post e vídeo em motion com a cara da tua marca, sem precisar gravar.</p></div>
+<div id="fila" aria-hidden="true"></div></div></section>
+<section id="trabalhos"><div class="band" style="padding-bottom:clamp(28px,4vw,56px)"><div class="in topo" style="margin-bottom:0"><h2>Trabalhos que já estão no ar</h2><p>Os vídeos também são meus, feitos em código. Abre os sites e testa no teu celular.</p></div></div>
+<article class="caso c1"><div class="in"><div><p class="tipo">Padaria</p><h3>Bella Curitiba</h3><p class="t">Quem procura padaria perto acha a Bella no Google, abre o site com horário e endereço e tira dúvida no WhatsApp a qualquer hora.</p><ul><li>Site com SEO</li><li>Google com nota 4,4 em mais de mil avaliações</li><li>Atendente de IA que responde preço, cardápio e horário</li><li>Instagram e vídeos em motion</li></ul><a class="bt o" href="https://bellacuritibapanificadora.com.br" target="_blank" rel="noopener">Abrir o site da Bella</a></div><div class="cena"><div class="jan"><img src="m/desk-bella.webp" alt="Tela do site: Bella Curitiba" loading="lazy" width="1568" height="750"></div><button class="cel" data-ver="bella" aria-label="Assistir com som o vídeo: Bella Curitiba"><video data-rolo src="m/bella.mp4" poster="m/bella.webp" muted loop playsinline preload="none" aria-hidden="true" tabindex="-1"></video><span>Ver com som</span></button></div></div></article>
+<article class="caso c2"><div class="in"><div><p class="tipo">Dermatologista</p><h3>Dra. Mariana Zunino</h3><p class="t">O site nasceu do manual de marca dela. Cores, letras e assinatura foram direto pra tela, e a consulta fica a um toque no WhatsApp.</p><ul><li>Site feito a partir da identidade dela</li><li>Cada tratamento explicado no lugar certo</li><li>Botão de agendar com a mensagem pronta</li></ul><a class="bt o" href="https://dra-mariana-omega.vercel.app/" target="_blank" rel="noopener">Abrir o site da Dra. Mariana</a></div><div class="cena"><div class="jan"><img src="m/desk-mariana.webp" alt="Tela do site: Dra. Mariana Zunino" loading="lazy" width="1568" height="750"></div><button class="cel" data-ver="mariana" aria-label="Assistir com som o vídeo: Dra. Mariana Zunino"><video data-rolo src="m/mariana.mp4" poster="m/mariana.webp" muted loop playsinline preload="none" aria-hidden="true" tabindex="-1"></video><span>Ver com som</span></button></div></div></article>
+<article class="caso c3"><div class="in"><div><p class="tipo">Stands pra feiras e eventos</p><h3>Conceito Stands</h3><p class="t">Uma feira dura três dias. O site mostra os stands reais o ano todo e leva o pedido de orçamento pro WhatsApp deles.</p><ul><li>Site com serviços, processo e portfólio</li><li>Fotos de projetos reais deles</li><li>Orçamento abre o WhatsApp com a mensagem pronta</li></ul><a class="bt o" href="https://conceitostands.com.br/" target="_blank" rel="noopener">Abrir o site da Conceito</a></div><div class="cena"><div class="jan"><img src="m/desk-conceito.webp" alt="Tela do site: Conceito Stands" loading="lazy" width="1568" height="750"></div><button class="cel" data-ver="conceito" aria-label="Assistir com som o vídeo: Conceito Stands"><video data-rolo src="m/conceito.mp4" poster="m/conceito.webp" muted loop playsinline preload="none" aria-hidden="true" tabindex="-1"></video><span>Ver com som</span></button></div></div></article>
+<article class="caso c4"><div class="in"><div><p class="tipo">Projeto autoral, estúdio fictício</p><h3>Studio Aura</h3><p class="t">A pessoa rola a página e a sala se monta na tela: piso, tapete, sofá e luz. É o tipo de site pra quem vende projeto bonito e precisa mostrar isso no primeiro segundo.</p><div style="height:26px"></div><a class="bt o" href="https://aura-design-five.vercel.app" target="_blank" rel="noopener">Ver a sala se montar</a></div><div class="cena"><div class="jan"><img src="m/desk-aura.webp" alt="Tela do site: Studio Aura" loading="lazy" width="1568" height="750"></div></div></div></article></section>
+<section class="band claro" id="servicos"><div class="in"><div class="topo"><h2>O que eu faço pela tua empresa</h2><p>Dá pra contratar um só ou juntar. Toca no que tu precisa e a conversa já começa no assunto certo.</p></div>
+<div class="duo"><div><div class="vis" data-s="0" aria-hidden="true"><div class="tel"><div class="rola on"><img src="m/site-mariana.webp" alt="" loading="lazy"></div><video src="m/bella.mp4" poster="m/bella.webp" muted loop playsinline preload="none"></video><video src="m/atendente.mp4" poster="m/atendente.webp" muted loop playsinline preload="none"></video><video src="m/mariana.mp4" poster="m/mariana.webp" muted loop playsinline preload="none"></video><video src="m/conceito.mp4" poster="m/conceito.webp" muted loop playsinline preload="none"></video></div></div></div>
+<div class="lista"><a class="sv on" data-z="Oi, Gabriel! Vi o site da GV e quero saber de site pra minha empresa."><div><h3>Site e landing page</h3><p>Abre rápido no celular, explica o que tu vende e leva o cliente pro WhatsApp.</p><span>Quero esse</span></div><img src="m/site-mariana.webp" alt="" loading="lazy"></a><a class="sv" data-z="Oi, Gabriel! Vi o site da GV e quero saber de Google pra minha empresa."><div><h3>Google</h3><p>Perfil da empresa, avaliações e busca trabalhados pra tu aparecer quando procuram o teu serviço por perto.</p><span>Quero esse</span></div><img src="m/google.webp" alt="" loading="lazy"></a><a class="sv" data-z="Oi, Gabriel! Vi o site da GV e quero saber de IA no WhatsApp pra minha empresa."><div><h3>IA no WhatsApp</h3><p>Um atendente que responde as dúvidas de sempre na hora, de madrugada e com a loja cheia também.</p><span>Quero esse</span></div><img src="m/atendente.webp" alt="" loading="lazy"></a><a class="sv" data-z="Oi, Gabriel! Vi o site da GV e quero saber de redes sociais pra minha empresa."><div><h3>Redes sociais</h3><p>Roteiro, arte, legenda e postagem. Tu só aprova.</p><span>Quero esse</span></div><img src="m/mariana.webp" alt="" loading="lazy"></a><a class="sv" data-z="Oi, Gabriel! Vi o site da GV e quero saber de vídeo em motion pra minha empresa."><div><h3>Vídeo em motion</h3><p>Tua marca em movimento pra reel, anúncio e apresentação, sem precisar gravar.</p><span>Quero esse</span></div><img src="m/conceito.webp" alt="" loading="lazy"></a></div></div></div></section>
+<section class="band" id="como"><div class="in"><div class="topo"><h2>Como funciona</h2></div>
+<ol class="pas"><li><h3>Conversa</h3><p>Tu me conta o que a empresa vende e o que está travando.</p></li><li><h3>Proposta</h3><p>Mando o que entra, o valor e o prazo por escrito.</p></li><li><h3>Produção</h3><p>Eu faço e tu acompanha e aprova antes de ir pro ar.</p></li><li><h3>No ar</h3><p>Publico, testo no celular e te mostro como usar.</p></li></ol></div></section>
+<section class="band" id="duvidas" style="padding-top:0"><div class="in faq"><h2>Dúvidas comuns</h2><div>
+<details open><summary>Quanto custa?</summary><p>Depende do serviço e do tamanho do projeto. Me chama no WhatsApp, conta o que tu precisa e eu passo o valor por escrito.</p></details>
+<details><summary>Como é o pagamento de um site?</summary><p>50% na assinatura do contrato e 50% na entrega.</p></details>
+<details><summary>Atende empresa de fora de Curitiba?</summary><p>Sim. Tudo pode ser feito online, com empresa de qualquer lugar do Brasil.</p></details>
+<details><summary>O atendente de IA marca consulta ou fecha pedido?</summary><p>Não. Ele responde as dúvidas na hora, 24h, e quem fecha continua sendo a tua equipe.</p></details>
+<details><summary>Já tenho site. Dá pra aproveitar?</summary><p>Me manda o link no WhatsApp e me conta o que incomoda nele. Aí eu te digo se vale ajustar ou refazer.</p></details></div></div></section>
+
+<section class="band fim"><img class="g" src="m/gv-mono.svg" alt="" aria-hidden="true"><div class="in"><h2>Me conta o que a tua empresa precisa</h2><p>Quem responde sou eu, Gabriel.</p><a class="bt" data-z="Oi, Gabriel! Vi o site da GV e quero falar sobre a minha empresa.">Chamar no WhatsApp</a></div></section>
+</main>
+<footer><span>GV Front End, Gabriel Vigo</span><a href="https://instagram.com/gv_frontend" target="_blank" rel="noopener">@gv_frontend</a><a href="https://lp-portfolio-bay.vercel.app" target="_blank" rel="noopener">É recrutador? Veja o portfólio</a></footer>
+<a class="bt fixo" data-z="Oi, Gabriel! Vi o site da GV e quero um orçamento.">Pedir orçamento no WhatsApp</a>
+<dialog id="ver" aria-label="Vídeo com som"><video controls playsinline></video><button class="fecha">Fechar</button></dialog>
+<script>
+{const zap=t=>'https://wa.me/5541999241144?text='+encodeURIComponent(t);
+document.querySelectorAll('[data-z]').forEach(a=>{a.href=zap(a.dataset.z);a.target='_blank';a.rel='noopener'});
+const f=document.querySelector('.fixo'),h=document.querySelector('#palco'),z=document.querySelector('.fim');let a=1,b=0;
+const o=new IntersectionObserver(es=>{es.forEach(e=>{if(e.target===h)a=e.isIntersecting;else b=e.isIntersecting});f.classList.toggle('on',!a&&!b)});o.observe(h);o.observe(z)}
+</script>
+<script src="m/cena.js?v=5f2917aa" defer></script>
+</body>
+</html>
