@@ -157,7 +157,12 @@ footer{border-top:1px solid var(--line);padding:26px max(5vw,18px) 96px;color:va
 document.querySelectorAll('[data-z]').forEach(a=>{a.href=zap(a.dataset.z);a.target='_blank';a.rel='noopener'});
 const f=document.querySelector('.fixo'),h=document.querySelector('#palco'),z=document.querySelector('.fim');let a=1,b=0;
 const o=new IntersectionObserver(es=>{es.forEach(e=>{if(e.target===h)a=e.isIntersecting;else b=e.isIntersecting});f.classList.toggle('on',!a&&!b)});o.observe(h);o.observe(z)}
+/* medição sem cookie: visitas, e clique no WhatsApp contado como /clicou-whatsapp/ONDE */
+window.va=window.va||function(){(window.vaq=window.vaq||[]).push(arguments)};
+{const onde=a=>a.closest('header')?'topo':a.closest('#palco')?'abertura':a.closest('.sv')?'servico-'+([...document.querySelectorAll('.sv')].indexOf(a.closest('.sv'))+1):a.classList.contains('fixo')?'botao-fixo':'fim';
+document.querySelectorAll('[data-z]').forEach(a=>a.addEventListener('click',()=>{const p='/clicou-whatsapp/'+onde(a);window.va('pageview',{route:p,path:p})}))}
 </script>
+<script defer src="/_vercel/insights/script.js"></script>
 <script src="m/cena.js?v=5f2917aa" defer></script>
 </body>
 </html>
